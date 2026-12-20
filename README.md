@@ -17,7 +17,7 @@
 
 ## What it does
 
-MotorVault keeps track of a dealership with several branches across the UAE. One database holds its vehicles, employees, customers, test drives, sales and service history, and the desktop app lets staff work with all of it without writing SQL.
+MotorVault keeps track of a dealership with several branches. One database holds its vehicles, employees, customers, test drives, sales and service history, and the desktop app lets staff work with all of it without writing SQL.
 
 - **A tab for every table.** Search, insert, update and delete on all 12 tables.
 - **Dropdowns instead of IDs.** Branches, employees, customers and vehicles are picked from lists that show their names.
