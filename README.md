@@ -108,3 +108,9 @@ Open the `MotorVaultGUI` folder in NetBeans with **File > Open Project**, then r
 
 Dates use the `DD-MM-YYYY` format.
 
+## Team
+
+- Mustafa Al-Abdullah: b00098830@aus.edu
+- Ahmed Saad: b00089723@aus.edu
+- Ali Abdelatief: b00099836@aus.edu
+
