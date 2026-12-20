@@ -1,0 +1,17 @@
+# Database login
+db.properties
+
+# Build output
+target/
+*.class
+
+# Editors
+.idea/
+.vscode/
+nbactions.xml
+nb-configuration.xml
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
