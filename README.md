@@ -98,7 +98,6 @@ Git ignores `db.properties`, so your login stays on your computer.
 
 Open the `MotorVaultGUI` folder in NetBeans with **File > Open Project**, then run it. NetBeans downloads the Oracle driver the first time.
 
-To use an older JDK, lower `maven.compiler.release` in `pom.xml`. The code compiles for Java 21 and newer.
 
 ## Using the app
 
@@ -109,11 +108,3 @@ To use an older JDK, lower `maven.compiler.release` in `pom.xml`. The code compi
 
 Dates use the `DD-MM-YYYY` format.
 
-## Project structure
-
-```
-MotorVault/
-├── database/          SQL scripts
-├── docs/images/       Screenshots and diagrams
-└── MotorVaultGUI/     Java Swing app (Maven project)
-```
