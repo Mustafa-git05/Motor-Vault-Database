@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/banner.svg" alt="Animation of a sports car driving past a city skyline at night" width="100%">
+</p>
+
 <h1 align="center">MotorVault</h1>
 
 <p align="center">
